@@ -1,5 +1,9 @@
 # Pilot Check changelog
 
+## 1.0.3
+
+- Change the reply to test whether an existing installation picks up a new release while the app stays open overnight.
+
 ## 1.0.2
 
 - Use a new verification phrase to test whether an existing installation follows the default branch.

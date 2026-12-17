@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pilot-check",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Returns a fixed verification phrase for a marketplace installation test.",
   "author": {
     "name": "Digital Product Ops Pilot"
