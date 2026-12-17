@@ -1,0 +1,13 @@
+{
+  "name": "digital-product-ops-marketplace-pilot",
+  "version": "1.0.0",
+  "description": "Pilot for testing discovery of an optional plugin in Devin.",
+  "optionalPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/First-horizon/digital-product-ops-marketplace-pilot.git",
+      "path": "plugins/pilot-check",
+      "sha": "d4ae9e5d88bfe0c749423f8f5560feb8f9d51e4d"
+    }
+  ]
+}
