@@ -23,7 +23,7 @@ This public test catalog contains one synthetic plugin. Use a separate pilot mar
 
 ## Test Devin Marketplace discovery
 
-The repository root is a Devin bundle. Its one optional entry points to the portable Pilot Check release at `d4ae9e5`. It has no required plugins and should install no skills by itself. Devin documents [optional plugins](https://docs.devin.ai/cli/extensibility/plugins/overview) as an allowlist. Whether an optional entry produces an installable card is the question under test.
+The repository root is a Devin bundle. Its one optional entry points to Pilot Check 1.0.1 at [`bd0f4d5`](https://github.com/First-horizon/digital-product-ops-marketplace-pilot/commit/bd0f4d5cbf3793086144021360632389f76ddf9a). It has no required plugins and should install no skills by itself. Devin documents [optional plugins](https://docs.devin.ai/cli/extensibility/plugins/overview) as an allowlist. Whether an optional entry produces an installable card is the question under test.
 
 1. Before installing anything, open [Devin Customize](https://app.devin.ai/customize) in a clean test account. Under **Myself → Plugins**, record whether `pilot-check` appears in the installed list or in **Marketplace**. Avoid direct installation until the discovery test is complete.
 2. Under **Myself**, choose **Add plugin → From repository**. Enter `First-horizon/digital-product-ops-marketplace-pilot` and leave the subdirectory empty. Review the source and scope. Stop if the preview proposes additional components or a required child. A personal installation syncs across signed-in devices.
