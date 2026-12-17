@@ -1,0 +1,17 @@
+{
+  "name": "digital-product-ops-marketplace-pilot",
+  "owner": {
+    "name": "Digital Product Ops Pilot"
+  },
+  "metadata": {
+    "description": "Isolated marketplace for testing plugin discovery and refresh.",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "pilot-check",
+      "source": "pilot-check",
+      "description": "Returns a fixed verification phrase for a marketplace installation test."
+    }
+  ]
+}

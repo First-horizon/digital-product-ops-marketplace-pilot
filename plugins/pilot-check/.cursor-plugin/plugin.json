@@ -1,0 +1,13 @@
+{
+  "name": "pilot-check",
+  "displayName": "Pilot Check",
+  "version": "1.0.0",
+  "description": "Returns a fixed verification phrase for a marketplace installation test.",
+  "author": {
+    "name": "Digital Product Ops Pilot"
+  },
+  "keywords": [
+    "pilot",
+    "verification"
+  ]
+}
