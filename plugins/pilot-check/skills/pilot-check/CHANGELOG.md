@@ -1,5 +1,9 @@
 # Pilot Check changelog
 
+## 1.0.2
+
+- Use a new verification phrase to test whether an existing installation follows the default branch.
+
 ## 1.0.1
 
 - Change the verification phrase so testers can distinguish this release from a cached installation.
